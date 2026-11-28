@@ -1,6 +1,6 @@
 extends Node3D
 
-const DEBUG = true
+const DEBUG = false
 
 @export var commands: Node3D
 @export var bulletSmoke: Node3D
@@ -28,14 +28,15 @@ const scenes = {
 }
 
 const musicTracks = {
+	"beach_rap": preload("res://audio/tracks/example_music.mp3"), # TODO CrabPalace rap
 	"example_music": preload("res://audio/tracks/example_music.mp3"),
-	"example_music_long": preload("res://audio/tracks/example_music_long.mp3"),
 	"skate": preload("res://audio/tracks/skate.mp3"),
 	"camping": preload("res://audio/tracks/camping.mp3"),
 	"island": preload("res://audio/tracks/island.mp3")
 }
 
 const bgmMusic = {
+	"insideclub": preload("res://audio/bgm/bgm_inside_club.mp3"), # TODO CrabPalace loop (import as loop)
 	"apartment": preload("res://audio/bgm/bgm_apartment.mp3"),
 	"bubbles": preload("res://audio/bgm/loop_bubbles.mp3"),
 	"helicopter": preload("res://audio/bgm/helicopter.mp3"),
@@ -44,8 +45,7 @@ const bgmMusic = {
 	"obstacle": preload("res://audio/bgm/bgm_shooting_obstacle.mp3"),
 	"tacsim": preload("res://audio/bgm/bgm_mi6.mp3"),
 	"freelancer": preload("res://audio/bgm/bgm_freelancer.mp3"),
-	"outsideclub": preload("res://audio/bgm/bgm_outside_club.mp3"),
-	"insideclub": preload("res://audio/bgm/bgm_inside_club.mp3")
+	"outsideclub": preload("res://audio/bgm/bgm_outside_club.mp3")
 }
 
 const soundEffect = {
