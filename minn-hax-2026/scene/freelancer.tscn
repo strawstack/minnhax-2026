@@ -3464,6 +3464,12 @@ size = Vector3(1, 1, 0.20214844)
 [sub_resource type="BoxMesh" id="BoxMesh_iuy5y"]
 size = Vector3(0.2, 1, 0.2)
 
+[sub_resource type="BoxMesh" id="BoxMesh_kbkkx"]
+size = Vector3(0.080078125, 0.4892273, 1.3285675)
+
+[sub_resource type="BoxMesh" id="BoxMesh_xgph7"]
+size = Vector3(0.042114258, 0.8297081, 0.055353165)
+
 [node name="freelancer" type="Node3D" unique_id=385946146]
 script = ExtResource("1_hcsai")
 
@@ -4936,6 +4942,28 @@ Press F to skate
 and tap spacebar 
 to fly out"
 font_size = 16
+
+[node name="Sign" type="Node3D" parent="." unique_id=102170172]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.124941, 6.889524, -22.265598)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Sign" unique_id=420777136]
+transform = Transform3D(1.0000007, 0, 0, 0, 1, 0, 0, 0, 1, -0.45996094, -0.07286072, -0.05016327)
+mesh = SubResource("BoxMesh_kbkkx")
+surface_material_override/0 = ExtResource("14_xgph7")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="Sign" unique_id=656732952]
+transform = Transform3D(1.0000007, 0, 0, 0, 1, 0, 0, 0, 1, -0.45941162, -0.6931863, -0.08206749)
+mesh = SubResource("BoxMesh_xgph7")
+surface_material_override/0 = ExtResource("14_xgph7")
+
+[node name="Label3D" type="Label3D" parent="Sign" unique_id=1289729576]
+transform = Transform3D(-4.3711392e-08, 0, 1.0000001, 0, 1, 0, -1.0000001, 0, -4.3711392e-08, -0.41251564, -0.05872059, -0.6485882)
+text = "Yeah, the rooms are all empty. Pretty cool house though right?
+- LeBooBoo"
+font_size = 16
+horizontal_alignment = 2
+autowrap_mode = 2
+width = 250.0
 
 [connection signal="body_entered" from="doors/Area3D_MainDoor" to="doors/Area3D_MainDoor" method="_on_body_entered"]
 [connection signal="body_entered" from="doors/Area3D_SideDoor" to="doors/Area3D_SideDoor" method="_on_body_entered"]
