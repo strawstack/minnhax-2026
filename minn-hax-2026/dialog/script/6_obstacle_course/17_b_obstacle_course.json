@@ -12,6 +12,10 @@
 		"command": "playerCanSkate"
 	},
 	{
+		"name": "Command",
+		"command": "showSkateControls"
+	},
+	{
 		"name": "MonRoll",
 		"avatar": "",
 		"lines": [

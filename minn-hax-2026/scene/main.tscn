@@ -10,6 +10,7 @@
 [ext_resource type="AudioStream" uid="uid://c0fvltky8hqlw" path="res://audio/soundEffect/bullet_wood.mp3" id="7_b5f6u"]
 [ext_resource type="AudioStream" uid="uid://crjxychxyp8pn" path="res://audio/soundEffect/cowbell.mp3" id="7_of57s"]
 [ext_resource type="Script" uid="uid://cakfngxb6o8an" path="res://script/bullet_smoke.gd" id="8_of57s"]
+[ext_resource type="Texture2D" uid="uid://kk60dngx2bt2" path="res://image/zendaya.png" id="8_v2gmf"]
 [ext_resource type="AudioStream" uid="uid://cida67p77piw2" path="res://audio/soundEffect/gun_shot.mp3" id="9_tqoya"]
 [ext_resource type="AudioStream" uid="uid://h5t2cnoxkcok" path="res://audio/soundEffect/glass_break.mp3" id="11_wscrc"]
 [ext_resource type="AudioStream" uid="uid://byshfm0iwkex4" path="res://audio/soundEffect/tatto_needle.mp3" id="12_mswub"]
@@ -381,6 +382,26 @@ offset_right = 1160.0
 offset_bottom = 56.0
 scale = Vector2(0.6, 0.6)
 texture = ExtResource("2_brvut")
+
+[node name="CanvasLayer_Zen" type="CanvasLayer" parent="." unique_id=61487547]
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer_Zen" unique_id=516843199]
+visible = false
+offset_left = 472.0
+offset_top = 248.0
+offset_right = 696.0
+offset_bottom = 480.0
+texture = ExtResource("8_v2gmf")
+
+[node name="Label" type="Label" parent="CanvasLayer_Zen" unique_id=980458391]
+visible = false
+offset_left = 472.0
+offset_top = 336.0
+offset_right = 696.0
+offset_bottom = 381.0
+theme_override_font_sizes/font_size = 32
+text = "With Zendaya"
+horizontal_alignment = 1
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1333780906]
 libraries/ = SubResource("AnimationLibrary_0ha60")

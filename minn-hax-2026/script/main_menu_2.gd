@@ -7,6 +7,7 @@ var gc
 func _ready() -> void:
 	gc = get_tree().current_scene
 	$titleScreen/enter_to_start.set_visible(false)
+	gc.playBGM("tacsim")
 	await gc.fadeIn()
 	startScene()
 

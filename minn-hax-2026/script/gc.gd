@@ -106,12 +106,14 @@ func _ready() -> void:
 	hideObjective()
 	hideRecording()
 	if DEBUG:
-		loadScene("freelancer")
+		loadScene("credits")
 	else:
 		# Show and Hide these just to make sure
 		$CanvasLayer_Fade.set_visible(true) 
 		$CanvasLayer_MusicDialog.set_visible(false)
 		$CanvasLayer_BeachFade.set_visible(false)
+		$CanvasLayer_Zen/TextureRect.set_visible(false)
+		$CanvasLayer_Zen/Label.set_visible(false)
 		loadScene("logo") # Calls "logoSceneEnds" on completion
 
 func beachFadeVisible():
@@ -271,7 +273,6 @@ func logoSceneEnds():
 	await fadeIn()
 	await get_tree().create_timer(4.0).timeout
 	await fadeOut()
-	playBGM("tacsim")
 	loadScene("mainMenu2") # Calls "mainMenuStartPress" on completion
 
 func showGameLoading(extraText: bool):
@@ -418,6 +419,18 @@ func loadCredits():
 	await fadeOut()
 	mouthLookup.clear()
 	loadScene("credits")
+
+func showZen():
+	$CanvasLayer_Zen/TextureRect.set_visible(true)
+
+func hideZen():
+	$CanvasLayer_Zen/TextureRect.set_visible(false)
+
+func showWithZen():
+	$CanvasLayer_Zen/Label.set_visible(true)
+
+func hideWithZen():
+	$CanvasLayer_Zen/Label.set_visible(false)
 
 # Music Track finishes playing
 func _on_audio_stream_player_music_track_finished() -> void:

@@ -4,6 +4,8 @@ Godot project files for the MinnHax 2026 Game Jam.
 
 # Todo
 
+- Update total game total playtime after test and estimate CrabPalace rap as negligable.
+
 - Add CrabPalace rap to beach.
 
 - Add CrabPalace club loop to club scene.

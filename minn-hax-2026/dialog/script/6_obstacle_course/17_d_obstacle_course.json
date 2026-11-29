@@ -4,6 +4,10 @@
 		"command": "hideFlag"
 	},
 	{
+		"name": "Command",
+		"command": "hideSkateControls"
+	},
+	{
 		"name": "GreenDay",
 		"avatar": "",
 		"lines": [

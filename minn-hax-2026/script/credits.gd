@@ -26,6 +26,16 @@ func slideIn():
 func loadMain():
 	await gc.fadeOut()
 	gc.mouthLookup.clear()
+	await get_tree().create_timer(1.0).timeout
+	gc.stopBGM()
+	gc.showZen()
+	await get_tree().create_timer(1.5).timeout
+	gc.hideZen()
+	await get_tree().create_timer(0.5).timeout
+	gc.showWithZen()
+	await get_tree().create_timer(1.5).timeout
+	gc.hideWithZen()
+	await get_tree().create_timer(1.0).timeout
 	gc.loadScene("mainMenu2")
 
 func _process(delta: float) -> void:

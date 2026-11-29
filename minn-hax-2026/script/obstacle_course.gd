@@ -12,9 +12,17 @@ func _ready() -> void:
 		"playerCanSkate": playerCanSkate,
 		"hideSkateBoardModel": hideSkateBoardModel,
 		"hideFlag": hideFlag,
-		"revealFlagLogo": revealFlagLogo
+		"revealFlagLogo": revealFlagLogo,
+		"showSkateControls": showSkateControls,
+		"hideSkateControls": hideSkateControls
 	}
 	startScene()
+
+func showSkateControls():
+	$CanvasLayer_SkateControls.set_visible(true)
+
+func hideSkateControls():
+	$CanvasLayer_SkateControls.set_visible(false)
 
 func revealFlagLogo():
 	$minnMaxLogo_Flag.reveal()

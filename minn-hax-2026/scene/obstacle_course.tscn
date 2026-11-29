@@ -1339,5 +1339,19 @@ outline_modulate = Color(0.42352942, 0.3137255, 0.18039216, 1)
 text = "You're late!
 - from GreenDay"
 
+[node name="CanvasLayer_SkateControls" type="CanvasLayer" parent="." unique_id=832620226]
+visible = false
+
+[node name="Label" type="Label" parent="CanvasLayer_SkateControls" unique_id=40118558]
+modulate = Color(1, 1, 1, 0.49803922)
+offset_left = 952.0
+offset_top = 8.0
+offset_right = 1154.0
+offset_bottom = 109.0
+text = "Skate Controls
+Roll - WASD
+Jump - Spacebar
+Switch Walking/Skating - F"
+
 [connection signal="body_entered" from="door/facade/Area3D" to="door/facade/Area3D" method="_on_body_entered"]
 [connection signal="timeout" from="TimerComment" to="." method="_on_timer_comment_timeout"]
