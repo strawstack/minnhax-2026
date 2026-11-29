@@ -1073,7 +1073,7 @@ prompt = "learn to skate"
 dialogFile = "res://dialog/script/6_obstacle_course/17_b_obstacle_course.json"
 
 [node name="minnMaxLogo_Flag" parent="." unique_id=438187878 instance=ExtResource("5_pnelr")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.605991, 6.722595, -40.9754)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.605991, 6.29815, -40.9754)
 prompt = "get flag"
 dialogFile = "res://dialog/script/6_obstacle_course/17_d_obstacle_course.json"
 startHidden = true

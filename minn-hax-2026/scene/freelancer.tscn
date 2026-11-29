@@ -17,6 +17,7 @@
 [ext_resource type="Material" uid="uid://ckkwd6wkk01q2" path="res://material/wood_light.tres" id="14_xgph7"]
 [ext_resource type="Material" uid="uid://c8afg082ijuws" path="res://material/runway.tres" id="15_sc522"]
 [ext_resource type="Material" uid="uid://c5ms3ytoe21hh" path="res://material/hard_floor.tres" id="16_55sxe"]
+[ext_resource type="Script" uid="uid://cjxb232k8eprp" path="res://script/area_3d_catch_player.gd" id="18_sc522"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_hybxs"]
 sky_top_color = Color(0.47058824, 0.6313726, 0.654902, 1)
@@ -3470,6 +3471,9 @@ size = Vector3(0.080078125, 0.4892273, 1.3285675)
 [sub_resource type="BoxMesh" id="BoxMesh_xgph7"]
 size = Vector3(0.042114258, 0.8297081, 0.055353165)
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_1ctlh"]
+size = Vector3(179.9049, 6.022827, 133.71071)
+
 [node name="freelancer" type="Node3D" unique_id=385946146]
 script = ExtResource("1_hcsai")
 
@@ -4965,6 +4969,15 @@ horizontal_alignment = 2
 autowrap_mode = 2
 width = 250.0
 
+[node name="Area3D_CatchPlayer" type="Area3D" parent="." unique_id=71358194]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("18_sc522")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D_CatchPlayer" unique_id=1892952344]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25.128967, -27.925941, -11.45002)
+shape = SubResource("BoxShape3D_1ctlh")
+
 [connection signal="body_entered" from="doors/Area3D_MainDoor" to="doors/Area3D_MainDoor" method="_on_body_entered"]
 [connection signal="body_entered" from="doors/Area3D_SideDoor" to="doors/Area3D_SideDoor" method="_on_body_entered"]
 [connection signal="body_entered" from="doors/Area3D_doorGarage" to="doors/Area3D_doorGarage" method="_on_body_entered"]
@@ -4977,3 +4990,4 @@ width = 250.0
 [connection signal="body_entered" from="doors/Area3D_doorDownBath" to="doors/Area3D_doorDownBath" method="_on_body_entered"]
 [connection signal="body_entered" from="doors/Area3D_doorWeights" to="doors/Area3D_doorWeights" method="_on_body_entered"]
 [connection signal="body_entered" from="doors/Area3D_doorOfficePatio" to="doors/Area3D_doorOfficePatio" method="_on_body_entered"]
+[connection signal="body_entered" from="Area3D_CatchPlayer" to="Area3D_CatchPlayer" method="_on_body_entered"]

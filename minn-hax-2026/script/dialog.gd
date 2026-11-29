@@ -79,6 +79,15 @@ func playDialog(dialog: Array):
 	else:
 		print("playDialog called while already playing")
 
+func playDialogAlways(dialog: Array):
+	resetDialog()
+	activeDialog = dialog
+	state = dialogState.LOAD_LINE
+	AudioServer.set_bus_volume_db(1, -20.0)
+	gc.hideObjective()
+	gc.showCrossHairs(false)
+	showDialog(true)
+
 # Set image and character name in UI
 func setAvatar(message: Dictionary):
 	if message["name"] in avatarLookup:

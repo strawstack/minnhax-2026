@@ -27,7 +27,7 @@ func _ready() -> void:
 	$BoatCutscene.set_visible(false)
 	gc.setObjectiveLetter("n")
 	await gc.fadeIn()
-	gc.playDialogFile("res://dialog/script/8_freelancer/22_inside_tac_sim.json")
+	gc.playDialogFileAlways("res://dialog/script/8_freelancer/22_inside_tac_sim.json")
 
 func resumeFreelancerBGM():
 	gc.playBGM("freelancer")

@@ -105,10 +105,11 @@ func _ready() -> void:
 	gc.setObjectiveLetter("s")
 	await gc.fadeIn()
 	if gc.DEBUG:
-		switchToPlayer2()
-		gc.playerCanMove = true
+		#switchToPlayer2()
+		#gc.playerCanMove = true
+		gc.playDialogFileAlways("res://dialog/script/9_club/34_get_off_boat.json")
 	else:
-		gc.playDialogFile("res://dialog/script/9_club/34_get_off_boat.json")
+		gc.playDialogFileAlways("res://dialog/script/9_club/34_get_off_boat.json")
 
 func allowPlayCowbell():
 	$CanvasLayer_CowbellControls.set_visible(true)
