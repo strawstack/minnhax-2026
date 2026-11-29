@@ -4332,7 +4332,7 @@ dialogFile = "res://dialog/script/8_freelancer/31_a_shooting_area.json"
 startHidden = true
 
 [node name="minnMaxLogo_shootingRangeButton" parent="." unique_id=1402778759 instance=ExtResource("6_36aw1")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 55.816692, 3.592094, -37.474026)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 55.816692, 3.3220506, -37.474026)
 prompt = "enter obstacle course"
 dialogFile = "res://dialog/script/8_freelancer/31_b_shooting_area.json"
 startHidden = true
