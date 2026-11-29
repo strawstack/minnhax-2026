@@ -306,7 +306,8 @@ environment = SubResource("Environment_jd5n0")
 
 [node name="Player" parent="." unique_id=1371449073 instance=ExtResource("2_bny3n")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.4838247, 0.24564838, -0.5392785)
-shootingAllowed = true
+noSkating = true
+hideBoard = true
 
 [node name="club_dj" parent="." unique_id=893693888 instance=ExtResource("3_561al")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 3.653242, 0, -5.226402)
@@ -395,6 +396,7 @@ mesh = SubResource("ArrayMesh_aanai")
 surface_material_override/0 = ExtResource("8_i3vv1")
 
 [node name="targets" type="Node3D" parent="." unique_id=1261192139]
+visible = false
 
 [node name="Target" parent="targets" unique_id=267441459 instance=ExtResource("7_bny3n")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -28.50966, 3.9761295, -1.9743207)
@@ -412,6 +414,7 @@ transform = Transform3D(-0.03611052, 0, -0.9993478, 0, 1, 0, 0.9993478, 0, -0.03
 transform = Transform3D(-0.9993478, 0, 0.036110565, 0, 1, 0, -0.036110565, 0, -0.9993478, 44.50543, 6.9644976, -3.8750906)
 
 [node name="labels" type="Node3D" parent="." unique_id=2071220291]
+visible = false
 
 [node name="Label3D" type="Label3D" parent="labels" unique_id=1713142903]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 20.292017, 4.1320863, -5.784049)

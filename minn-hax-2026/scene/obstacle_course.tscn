@@ -13,6 +13,7 @@
 [ext_resource type="Material" uid="uid://c0ayg3mf4l6lc" path="res://material/rust_triplanar.tres" id="11_g0kro"]
 [ext_resource type="Script" uid="uid://b0u8slsv175rf" path="res://script/door_blow.gd" id="11_oosvs"]
 [ext_resource type="PackedScene" uid="uid://bk2hv7rgrpui6" path="res://scene/characters/green_day_character.tscn" id="13_aga0h"]
+[ext_resource type="Script" uid="uid://bn2thlpfnqxxt" path="res://script/area_3d_catch_obstacle_course.gd" id="14_ysmyj"]
 
 [sub_resource type="Environment" id="Environment_jd5n0"]
 background_mode = 1
@@ -1040,6 +1041,9 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_wxrv5")
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_jd5n0"]
+size = Vector3(92.201935, 2.9574585, 104.36036)
+
 [node name="obstacleCourse" type="Node3D" unique_id=298529073]
 script = ExtResource("1_a4f43")
 
@@ -1353,5 +1357,16 @@ Roll - WASD
 Jump - Spacebar
 Switch Walking/Skating - F"
 
+[node name="Area3D_Catch_ObstacleCourse" type="Area3D" parent="." unique_id=673225815]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.296074, -9.967499, -22.543892)
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("14_ysmyj")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D_Catch_ObstacleCourse" unique_id=882803405]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.9503784, 0.28189087, -0.2533455)
+shape = SubResource("BoxShape3D_jd5n0")
+
 [connection signal="body_entered" from="door/facade/Area3D" to="door/facade/Area3D" method="_on_body_entered"]
 [connection signal="timeout" from="TimerComment" to="." method="_on_timer_comment_timeout"]
+[connection signal="body_entered" from="Area3D_Catch_ObstacleCourse" to="Area3D_Catch_ObstacleCourse" method="_on_body_entered"]

@@ -6890,7 +6890,7 @@ size = Vector3(1.2089844, 0.6993408, 0.14013672)
 size = Vector3(0.13378906, 1, 0.09484863)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_uhslb"]
-size = Vector3(93.611694, 3.6591797, 105.230484)
+size = Vector3(111.84088, 3.6591797, 124.11206)
 
 [node name="island" type="Node3D" unique_id=1778808922 node_paths=PackedStringArray("animationPlayer_Cowbell")]
 script = ExtResource("1_0stp1")
@@ -7891,7 +7891,7 @@ mesh = SubResource("ArrayMesh_8g4af")
 surface_material_override/0 = ExtResource("4_tho0w")
 
 [node name="cat_carrier" type="MeshInstance3D" parent="sceneSeeEverything/interview_scene" unique_id=1069714368]
-transform = Transform3D(0.9390199, 0.15135953, 0.30875102, -0.14378643, 0.98847723, -0.04727717, -0.3123488, 0, 0.9499673, 15.1, 0.47499996, -11.599999)
+transform = Transform3D(0.9390198, 0.15135951, 0.30875102, -0.14378642, 0.9884772, -0.04727717, -0.31234878, 0, 0.9499673, 15.1, 0.47499996, -11.599999)
 mesh = SubResource("ArrayMesh_m4brd")
 surface_material_override/0 = ExtResource("7_salic")
 
@@ -8731,7 +8731,7 @@ collision_mask = 2
 script = ExtResource("37_u5ehp")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D_CatchPlayerIsland" unique_id=523422693]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.053156, -11.648504, -12.261665)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.167749, -11.648504, -9.849436)
 shape = SubResource("BoxShape3D_uhslb")
 
 [connection signal="body_entered" from="logoPoints/Area3D_ClubHallway" to="logoPoints/Area3D_ClubHallway" method="_on_body_entered"]
