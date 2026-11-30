@@ -2,6 +2,7 @@
 
 [ext_resource type="Material" uid="uid://bxbx4nfdugx0x" path="res://material/beach_water.tres" id="1_3bdx3"]
 [ext_resource type="Material" uid="uid://dcg7oh46v3abn" path="res://material/flash_light_beach.tres" id="1_7gvk8"]
+[ext_resource type="Material" uid="uid://c0iax1mk05qvp" path="res://material/arcade_strong.tres" id="2_r4t23"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_75ou1"]
 
@@ -4843,6 +4844,7 @@ mesh = SubResource("ArrayMesh_ujelq")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.476994, 2.7696185, -4.0453396)
 gi_lightmap_texel_scale = 10.0
 mesh = SubResource("ArrayMesh_7gvk8")
+surface_material_override/0 = ExtResource("2_r4t23")
 
 [node name="Cube_012" type="MeshInstance3D" parent="." unique_id=671155584]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -32, 2, -0.5)
