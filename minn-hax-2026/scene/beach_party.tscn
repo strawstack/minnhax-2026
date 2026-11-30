@@ -20,6 +20,7 @@ sky_material = SubResource("ProceduralSkyMaterial_k82v5")
 
 [sub_resource type="Environment" id="Environment_jd5n0"]
 background_mode = 2
+background_energy_multiplier = 1.3
 sky = SubResource("Sky_y4fha")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mk53a"]
@@ -317,24 +318,11 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.001655221, -0.014924049, 0
 
 [node name="beach_shadow" type="Node3D" parent="." unique_id=1602424804]
 
-[node name="light" type="Node3D" parent="beach_shadow" unique_id=1986401837]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.712933, 11.367319, -16.633825)
-
-[node name="DirectionalLight3D" type="DirectionalLight3D" parent="beach_shadow/light" unique_id=893882098]
-transform = Transform3D(1, 0, 0, 0, 0.49999997, 0.86602545, 0, -0.86602545, 0.49999997, 12.712933, 11.632681, 33.633827)
-light_energy = 0.7
-light_bake_mode = 1
-
-[node name="SpotLight3D" type="SpotLight3D" parent="beach_shadow/light" unique_id=947984744]
-transform = Transform3D(1, 0, 0, 0, 0.7071068, 0.7071068, 0, -0.7071068, 0.7071068, 16.077652, -7.20141, 15)
-light_bake_mode = 1
-spot_range = 12.0
-
 [node name="Rocks" type="Node3D" parent="." unique_id=956392159]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 8.501631, 0, -6.499759)
 
 [node name="Cube_023" type="MeshInstance3D" parent="Rocks" unique_id=409787930]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0.5, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0.5, -0.56047344)
 mesh = SubResource("ArrayMesh_0oaca")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Rocks/Cube_023" unique_id=1869019149]
@@ -343,7 +331,7 @@ mesh = SubResource("ArrayMesh_0oaca")
 shape = SubResource("ConcavePolygonShape3D_561al")
 
 [node name="Cube_024" type="MeshInstance3D" parent="Rocks" unique_id=1825502351]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5, 0.5, -1)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.499999, 0.5, -1.5604739)
 mesh = SubResource("ArrayMesh_18qxj")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Rocks/Cube_024" unique_id=248147665]
@@ -352,7 +340,7 @@ mesh = SubResource("ArrayMesh_18qxj")
 shape = SubResource("ConcavePolygonShape3D_bny3n")
 
 [node name="Cube_055" type="MeshInstance3D" parent="Rocks" unique_id=203856703]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 1.5, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 1.5, -0.5604739)
 mesh = SubResource("ArrayMesh_fsdxv")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Rocks/Cube_055" unique_id=263785125]
@@ -368,7 +356,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.2133923, 0, -5.3124228)
 [node name="LeBooBoo" parent="lebooboos/RotateBoo" unique_id=554539940 instance=ExtResource("6_18qxj")]
 
 [node name="RotateBoo2" type="Node3D" parent="lebooboos" unique_id=255154710]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.489547, 3.898529, -6.488623)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.489547, 3.898529, -5.928149)
 
 [node name="LeBooBoo" parent="lebooboos/RotateBoo2" unique_id=62168420 instance=ExtResource("6_18qxj")]
 

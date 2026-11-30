@@ -28,7 +28,7 @@ const scenes = {
 }
 
 const musicTracks = {
-	"beach_rap": preload("res://audio/tracks/example_music.mp3"), # TODO CrabPalace rap
+	"beach_rap": preload("res://audio/tracks/melt.mp3"),
 	"example_music": preload("res://audio/tracks/example_music.mp3"),
 	"skate": preload("res://audio/tracks/skate.mp3"),
 	"camping": preload("res://audio/tracks/camping.mp3"),
@@ -36,7 +36,7 @@ const musicTracks = {
 }
 
 const bgmMusic = {
-	"insideclub": preload("res://audio/bgm/bgm_inside_club.mp3"), # TODO CrabPalace loop (import as loop)
+	"insideclub": preload("res://audio/bgm/bgm_inside_club_loop.mp3"),
 	"apartment": preload("res://audio/bgm/bgm_apartment.mp3"),
 	"bubbles": preload("res://audio/bgm/loop_bubbles.mp3"),
 	"helicopter": preload("res://audio/bgm/helicopter.mp3"),
@@ -106,7 +106,7 @@ func _ready() -> void:
 	hideObjective()
 	hideRecording()
 	if DEBUG:
-		loadScene("beach")
+		loadScene("beachParty")
 	else:
 		# Show and Hide these just to make sure
 		$CanvasLayer_Fade.set_visible(true) 
